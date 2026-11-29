@@ -3,13 +3,13 @@
         "Empresa": "AmericaMovil",
         "Ticker": "AMXB.MX",
         "Price": 24.26,
-        "Shares": 59702000000,
+        "Shares": 59697100000,
         "Net Income TTM": 91149033472,
-        "EPS TTM": 1.5267333334226658,
-        "PER TTM": 15.890135801000282,
+        "EPS TTM": 1.526858649281121,
+        "PER TTM": 15.888831629189873,
         "Net Income Fiscal": 82819082000.0,
-        "EPS Fiscal": 1.387207832233426,
-        "PER Fiscal": 17.488367234014984
+        "EPS Fiscal": 1.3873216956937606,
+        "PER Fiscal": 17.48693188847469
     },
     {
         "Empresa": "WalmartMexico",
@@ -27,13 +27,13 @@
         "Empresa": "Banorte",
         "Ticker": "GFNORTEO.MX",
         "Price": 210.76,
-        "Shares": null,
+        "Shares": 2774660273,
         "Net Income TTM": 63724793856,
-        "EPS TTM": null,
-        "PER TTM": null,
+        "EPS TTM": 22.966701356595234,
+        "PER TTM": 9.176764078027997,
         "Net Income Fiscal": 58788000000.0,
-        "EPS Fiscal": null,
-        "PER Fiscal": null
+        "EPS Fiscal": 21.187458721365417,
+        "PER Fiscal": 9.947394011319997
     },
     {
         "Empresa": "Bimbo",
@@ -63,13 +63,13 @@
         "Empresa": "Alsea",
         "Ticker": "ALSEA.MX",
         "Price": 58.38,
-        "Shares": 787197269,
+        "Shares": 786889439,
         "Net Income TTM": 1872568064,
-        "EPS TTM": 2.378778659101268,
-        "PER TTM": 24.542005947731468,
+        "EPS TTM": 2.3797092338406642,
+        "PER TTM": 24.53240890517505,
         "Net Income Fiscal": 2232257000.0,
-        "EPS Fiscal": 2.8357021650185628,
-        "PER Fiscal": 20.587493538700965
+        "EPS Fiscal": 2.8368114875665524,
+        "PER Fiscal": 20.579442890679704
     },
     {
         "Empresa": "Cemex",
@@ -111,13 +111,13 @@
         "Empresa": "KimberlyClark",
         "Ticker": "KIMBERA.MX",
         "Price": 39.45,
-        "Shares": 1549573973,
+        "Shares": 1548973973,
         "Net Income TTM": 7931856896,
-        "EPS TTM": 5.118733945075109,
-        "PER TTM": 7.706983879862727,
+        "EPS TTM": 5.120716702965544,
+        "PER TTM": 7.703999711046981,
         "Net Income Fiscal": 7581467000.0,
-        "EPS Fiscal": 4.892613797147198,
-        "PER Fiscal": 8.063174743733635
+        "EPS Fiscal": 4.894508966678422,
+        "PER Fiscal": 8.060052656675813
     },
     {
         "Empresa": "GrupoMexico",
@@ -303,13 +303,13 @@
         "Empresa": "FibraUnoAdministracion",
         "Ticker": "FUNO11.MX",
         "Price": 36.1,
-        "Shares": 3838823784,
+        "Shares": 3810649852,
         "Net Income TTM": 25449457664,
-        "EPS TTM": 6.629493588653873,
-        "PER TTM": 5.445363136301056,
+        "EPS TTM": 6.678508562166368,
+        "PER TTM": 5.405398475417979,
         "Net Income Fiscal": 24456014000.0,
-        "EPS Fiscal": 6.370705032601726,
-        "PER Fiscal": 5.666562776844992
+        "EPS Fiscal": 6.417806660237856,
+        "PER Fiscal": 5.624974685457737
     },
     {
         "Empresa": "GrupoAeroportuarioDelCentroNorte",
@@ -495,7 +495,7 @@
         "Empresa": "MegacableCpo",
         "Ticker": "MEGACPO.MX",
         "Price": 56.79,
-        "Shares": null,
+        "Shares": 0,
         "Net Income TTM": null,
         "EPS TTM": null,
         "PER TTM": null,
