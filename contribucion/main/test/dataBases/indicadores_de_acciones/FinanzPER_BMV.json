@@ -2,134 +2,134 @@
     {
         "Empresa": "AmericaMovil",
         "Ticker": "AMXB.MX",
-        "Price": 24.26,
+        "Price": 24.3,
         "Shares": 59697100000,
         "Net Income TTM": 91149033472,
         "EPS TTM": 1.526858649281121,
-        "PER TTM": 15.888831629189873,
+        "PER TTM": 15.915029208133301,
         "Net Income Fiscal": 82819082000.0,
         "EPS Fiscal": 1.3873216956937606,
-        "PER Fiscal": 17.48693188847469
+        "PER Fiscal": 17.5157644225035
     },
     {
         "Empresa": "WalmartMexico",
         "Ticker": "WALMEX.MX",
-        "Price": 53.19,
+        "Price": 53.31,
         "Shares": 17220231803,
         "Net Income TTM": 49278566400,
         "EPS TTM": 2.861666844195152,
-        "PER TTM": 18.587069318671777,
+        "PER TTM": 18.62900292119557,
         "Net Income Fiscal": 49890741000.0,
         "EPS Fiscal": 2.897216574710008,
-        "PER Fiscal": 18.359000312333905
+        "PER Fiscal": 18.400419376772334
     },
     {
         "Empresa": "Banorte",
         "Ticker": "GFNORTEO.MX",
-        "Price": 210.76,
-        "Shares": 2774660273,
+        "Price": 211.3,
+        "Shares": null,
         "Net Income TTM": 63724793856,
-        "EPS TTM": 22.966701356595234,
-        "PER TTM": 9.176764078027997,
+        "EPS TTM": null,
+        "PER TTM": null,
         "Net Income Fiscal": 58788000000.0,
-        "EPS Fiscal": 21.187458721365417,
-        "PER Fiscal": 9.947394011319997
+        "EPS Fiscal": null,
+        "PER Fiscal": null
     },
     {
         "Empresa": "Bimbo",
         "Ticker": "BIMBOA.MX",
-        "Price": 71.18,
+        "Price": 71.21,
         "Shares": 4296284215,
         "Net Income TTM": 12563964928,
         "EPS TTM": 2.924379370464903,
-        "PER TTM": 24.3402072654767,
+        "PER TTM": 24.350465852410725,
         "Net Income Fiscal": 11133000000.0,
         "EPS Fiscal": 2.5913090109658863,
-        "PER Fiscal": 27.46874251537771
+        "PER Fiscal": 27.480319675752266
     },
     {
         "Empresa": "Televisa",
         "Ticker": "TLEVISACPO.MX",
-        "Price": 8.16,
+        "Price": 8.19,
         "Shares": 2616455556,
         "Net Income TTM": -6612867072,
         "EPS TTM": -2.5274142558376407,
-        "PER TTM": -3.2285961753806744,
+        "PER TTM": -3.2404660142607504,
         "Net Income Fiscal": -9168271000.0,
         "EPS Fiscal": -3.504080540934669,
-        "PER Fiscal": -2.3287135968123107
+        "PER Fiscal": -2.3372750438594143
     },
     {
         "Empresa": "Alsea",
         "Ticker": "ALSEA.MX",
-        "Price": 58.38,
+        "Price": 58.31,
         "Shares": 786889439,
         "Net Income TTM": 1872568064,
         "EPS TTM": 2.3797092338406642,
-        "PER TTM": 24.53240890517505,
+        "PER TTM": 24.502993546775556,
         "Net Income Fiscal": 2232257000.0,
         "EPS Fiscal": 2.8368114875665524,
-        "PER Fiscal": 20.579442890679704
+        "PER Fiscal": 20.554767299683686
     },
     {
         "Empresa": "Cemex",
         "Ticker": "CEMEXCPO.MX",
-        "Price": 19.83,
+        "Price": 19.84,
         "Shares": 14429524537,
         "Net Income TTM": 687774976,
         "EPS TTM": 0.04766442402425779,
-        "PER TTM": 416.03355974485174,
+        "PER TTM": 416.2433598254089,
         "Net Income Fiscal": 960000000.0,
         "EPS Fiscal": 0.06653025867473182,
-        "PER Fiscal": 298.05986621740624
+        "PER Fiscal": 298.2101737646667
     },
     {
         "Empresa": "Femsa",
         "Ticker": "FEMSAUBD.MX",
-        "Price": 248.75,
+        "Price": 249.21,
         "Shares": 2022672509,
         "Net Income TTM": 33324953600,
         "EPS TTM": 16.475704026093528,
-        "PER TTM": 15.097989112091367,
+        "PER TTM": 15.125909011554935,
         "Net Income Fiscal": 19431000000.0,
         "EPS Fiscal": 9.606597169606363,
-        "PER Fiscal": 25.893664073580872
+        "PER Fiscal": 25.941547834279756
     },
     {
         "Empresa": "Peñoles",
         "Ticker": "PE&OLES.MX",
-        "Price": 720.81,
+        "Price": 724.94,
         "Shares": 397475747,
         "Net Income TTM": 2190000128,
         "EPS TTM": 5.509770456510394,
-        "PER TTM": 130.82396184913372,
+        "PER TTM": 131.57353935560135,
         "Net Income Fiscal": 1372649000.0,
         "EPS Fiscal": 3.4534157375896446,
-        "PER Fiscal": 208.72378386249505
+        "PER Fiscal": 209.91970127117713
     },
     {
         "Empresa": "KimberlyClark",
         "Ticker": "KIMBERA.MX",
-        "Price": 39.45,
+        "Price": 39.56,
         "Shares": 1548973973,
         "Net Income TTM": 7931856896,
         "EPS TTM": 5.120716702965544,
-        "PER TTM": 7.703999711046981,
+        "PER TTM": 7.7254810790625745,
         "Net Income Fiscal": 7581467000.0,
         "EPS Fiscal": 4.894508966678422,
-        "PER Fiscal": 8.060052656675813
+        "PER Fiscal": 8.08252682124449
     },
     {
         "Empresa": "GrupoMexico",
         "Ticker": "GMEXICOB.MX",
-        "Price": 204.06,
+        "Price": 203.6,
         "Shares": 7825128866,
         "Net Income TTM": 6939701760,
         "EPS TTM": 0.8868482396696162,
-        "PER TTM": 230.09573777360137,
+        "PER TTM": 229.5770469994376,
         "Net Income Fiscal": 4922774000.0,
         "EPS Fiscal": 0.6290981381008736,
-        "PER Fiscal": 324.3691049794201
+        "PER Fiscal": 323.6378995090166
     },
     {
         "Empresa": "CocaColaFEMSAUB",
@@ -146,74 +146,74 @@
     {
         "Empresa": "CocaColaFEMSAL",
         "Ticker": "KOFUBL.MX",
-        "Price": 233.9,
+        "Price": 234.57,
         "Shares": 525208065,
         "Net Income TTM": 24285507584,
         "EPS TTM": 46.239784196764,
-        "PER TTM": 5.058414611207659,
+        "PER TTM": 5.072904298208552,
         "Net Income Fiscal": 23845000000.0,
         "EPS Fiscal": 45.40105453254988,
-        "PER Fiscal": 5.1518627135038795
+        "PER Fiscal": 5.166620079976934
     },
     {
         "Empresa": "ArcaContinental",
         "Ticker": "AC.MX",
-        "Price": 243.88,
+        "Price": 244.01,
         "Shares": 1698192061,
         "Net Income TTM": 18455525376,
         "EPS TTM": 10.867749178577746,
-        "PER TTM": 22.440709294315567,
+        "PER TTM": 22.452671292873305,
         "Net Income Fiscal": 19580455000.0,
         "EPS Fiscal": 11.530176974487693,
-        "PER Fiscal": 21.15145331590507
+        "PER Fiscal": 21.16272807780054
     },
     {
         "Empresa": "GrupoCarsoA1",
         "Ticker": "GCARSOA1.MX",
-        "Price": 189.13,
+        "Price": 190.0,
         "Shares": 2252216966,
         "Net Income TTM": 10584260608,
         "EPS TTM": 4.6994853372399294,
-        "PER TTM": 40.24483245032925,
+        "PER TTM": 40.42995910517928,
         "Net Income Fiscal": 8774585000.0,
         "EPS Fiscal": 3.8959767786422046,
-        "PER Fiscal": 48.544950533795046
+        "PER Fiscal": 48.768257819600585
     },
     {
         "Empresa": "GpoFinbursa",
         "Ticker": "GFINBURO.MX",
-        "Price": 48.36,
+        "Price": 48.12,
         "Shares": 5973607464,
         "Net Income TTM": 25534681088,
         "EPS TTM": 4.274583029079997,
-        "PER TTM": 11.313384175955134,
+        "PER TTM": 11.257238348779177,
         "Net Income Fiscal": 30866000000.0,
         "EPS Fiscal": 5.167061978212367,
-        "PER Fiscal": 9.359283903292944
+        "PER Fiscal": 9.31283584421953
     },
     {
         "Empresa": "GrupoAeroportuarioPacificoB",
         "Ticker": "GAPB.MX",
-        "Price": 449.65,
+        "Price": 450.21,
         "Shares": 519226576,
         "Net Income TTM": 10429870080,
         "EPS TTM": 20.087319413326792,
-        "PER TTM": 22.38476875623747,
+        "PER TTM": 22.4126470404663,
         "Net Income Fiscal": 9565171000.0,
         "EPS Fiscal": 18.421959587831267,
-        "PER Fiscal": 24.408369688152984
+        "PER Fiscal": 24.43876819148973
     },
     {
         "Empresa": "AsurB",
         "Ticker": "ASURB.MX",
-        "Price": 534.04,
+        "Price": 534.0,
         "Shares": 277050000,
         "Net Income TTM": 9982121984,
         "EPS TTM": 36.030037841544846,
-        "PER TTM": 14.822077133214083,
+        "PER TTM": 14.82096694842394,
         "Net Income Fiscal": 10488903000.0,
         "EPS Fiscal": 37.859242014076884,
-        "PER Fiscal": 14.105934815108881
+        "PER Fiscal": 14.104878269920123
     },
     {
         "Empresa": "GMexicoTransportes",
@@ -230,14 +230,14 @@
     {
         "Empresa": "ChedrauiB",
         "Ticker": "CHDRAUIB.MX",
-        "Price": 112.96,
+        "Price": 113.17,
         "Shares": 959240806,
         "Net Income TTM": 6299476992,
         "EPS TTM": 6.567148679035658,
-        "PER TTM": 17.200767870628965,
+        "PER TTM": 17.23274521883038,
         "Net Income Fiscal": 6535090000.0,
         "EPS Fiscal": 6.8127731421801085,
-        "PER Fiscal": 16.580619615913477
+        "PER Fiscal": 16.61144406810312
     },
     {
         "Empresa": "ElPuertodeLiverpool",
@@ -254,26 +254,26 @@
     {
         "Empresa": "ElPuertodeLiverpoolC",
         "Ticker": "LIVEPOLC-1.MX",
-        "Price": 102.21,
+        "Price": 102.15,
         "Shares": 192914882,
         "Net Income TTM": 18004420608,
         "EPS TTM": 93.32831361346192,
-        "PER TTM": 1.0951660438580662,
+        "PER TTM": 1.0945231521387484,
         "Net Income Fiscal": 17150061000.0,
         "EPS Fiscal": 88.89962672760518,
-        "PER Fiscal": 1.1497236125993955
+        "PER Fiscal": 1.1490486941300093
     },
     {
         "Empresa": "PrologisPropertyMexico",
         "Ticker": "FIBRAPL14.MX",
-        "Price": 86.18,
+        "Price": 86.38,
         "Shares": 1668204310,
         "Net Income TTM": 542790720,
         "EPS TTM": 0.32537424627562556,
-        "PER TTM": 264.8642324537162,
+        "PER TTM": 265.47890925216996,
         "Net Income Fiscal": 617324863.400115,
         "EPS Fiscal": 0.37005351185078467,
-        "PER Fiscal": 232.88523751329797
+        "PER Fiscal": 233.42569988858986
     },
     {
         "Empresa": "Kimberly-ClarkMexicoB",
@@ -290,38 +290,38 @@
     {
         "Empresa": "VistaOilGas",
         "Ticker": "VISTAA.MX",
-        "Price": 1050.72,
+        "Price": 1047.0,
         "Shares": 110227402,
         "Net Income TTM": 808600000,
         "EPS TTM": 7.3357439740800565,
-        "PER TTM": 143.23291594044028,
+        "PER TTM": 142.72580991095722,
         "Net Income Fiscal": 719063000.0,
         "EPS Fiscal": 6.523450493734761,
-        "PER Fiscal": 161.06813426562067
+        "PER Fiscal": 160.49788390447011
     },
     {
         "Empresa": "FibraUnoAdministracion",
         "Ticker": "FUNO11.MX",
-        "Price": 36.1,
-        "Shares": 3810649852,
+        "Price": 36.18,
+        "Shares": 3838823784,
         "Net Income TTM": 25449457664,
-        "EPS TTM": 6.678508562166368,
-        "PER TTM": 5.405398475417979,
+        "EPS TTM": 6.629493588653873,
+        "PER TTM": 5.4574304230297015,
         "Net Income Fiscal": 24456014000.0,
-        "EPS Fiscal": 6.417806660237856,
-        "PER Fiscal": 5.624974685457737
+        "EPS Fiscal": 6.370705032601726,
+        "PER Fiscal": 5.679120256682875
     },
     {
         "Empresa": "GrupoAeroportuarioDelCentroNorte",
         "Ticker": "OMAB.MX",
-        "Price": 261.91,
+        "Price": 262.9,
         "Shares": 336403425,
         "Net Income TTM": 5465634816,
         "EPS TTM": 16.24726269062213,
-        "PER TTM": 16.12025391521328,
+        "PER TTM": 16.18118725634596,
         "Net Income Fiscal": 5341704000.0,
         "EPS Fiscal": 15.878863302298424,
-        "PER Fiscal": 16.494253714123808
+        "PER Fiscal": 16.556600746222554
     },
     {
         "Empresa": "PromotorayOperadoraInfraestrL",
@@ -338,14 +338,14 @@
     {
         "Empresa": "PromotorayOperadoraInfraestr",
         "Ticker": "PINFRA.MX",
-        "Price": 324.84,
+        "Price": 323.99,
         "Shares": 325287385,
         "Net Income TTM": 8256131072,
         "EPS TTM": 25.381036746936868,
-        "PER TTM": 12.79853156665098,
+        "PER TTM": 12.765041996919257,
         "Net Income Fiscal": 14643300000.0,
         "EPS Fiscal": 45.01650133158407,
-        "PER Fiscal": 7.216020578926881
+        "PER Fiscal": 7.197138613983871
     },
     {
         "Empresa": "GrupoElektra",
@@ -362,14 +362,14 @@
     {
         "Empresa": "QualitasControladora",
         "Ticker": "Q.MX",
-        "Price": 197.76,
+        "Price": 197.7,
         "Shares": 394386086,
         "Net Income TTM": 4521766912,
         "EPS TTM": 11.465330731774346,
-        "PER TTM": 17.248521183252002,
+        "PER TTM": 17.243288015417278,
         "Net Income Fiscal": 5082097808.0,
         "EPS Fiscal": 12.886098136839442,
-        "PER Fiscal": 15.346771218095375
+        "PER Fiscal": 15.34211503750736
     },
     {
         "Empresa": "Alfa_A",
@@ -422,80 +422,80 @@
     {
         "Empresa": "Gentera",
         "Ticker": "GENTERA.MX",
-        "Price": 37.58,
+        "Price": 37.62,
         "Shares": 1579239112,
         "Net Income TTM": 8880098304,
         "EPS TTM": 5.623023287938932,
-        "PER TTM": 6.6832374819800195,
+        "PER TTM": 6.690351092924117,
         "Net Income Fiscal": 8216000000.0,
         "EPS Fiscal": 5.202505394889181,
-        "PER Fiscal": 7.2234427737293085
+        "PER Fiscal": 7.231131377000973
     },
     {
         "Empresa": "GCC",
         "Ticker": "GCC.MX",
-        "Price": 177.54,
+        "Price": 176.96,
         "Shares": 326163532,
         "Net Income TTM": 265368000,
         "EPS TTM": 0.8136041401464833,
-        "PER TTM": 218.21422881161254,
+        "PER TTM": 217.50135141659885,
         "Net Income Fiscal": 298789000.0,
         "EPS Fiscal": 0.9160711443362711,
-        "PER Fiscal": 193.80590808657615
+        "PER Fiscal": 193.17276948856886
     },
     {
         "Empresa": "BancodelBajio",
         "Ticker": "BBAJIOO.MX",
-        "Price": 57.48,
+        "Price": 57.56,
         "Shares": 1189931687,
         "Net Income TTM": 8096988160,
         "EPS TTM": 6.80458235414652,
-        "PER TTM": 8.44724878154694,
+        "PER TTM": 8.459005564819796,
         "Net Income Fiscal": 9079000000.0,
         "EPS Fiscal": 7.629849762963746,
-        "PER Fiscal": 7.533569046013878
+        "PER Fiscal": 7.544054180385506
     },
     {
         "Empresa": "FRAGUAB",
         "Ticker": "FRAGUAB.MX",
-        "Price": 448.29,
+        "Price": 450.0,
         "Shares": 95741677,
         "Net Income TTM": 4629609984,
         "EPS TTM": 48.35522135255684,
-        "PER TTM": 9.270767198675975,
+        "PER TTM": 9.306130494555283,
         "Net Income Fiscal": 4902005000.0,
         "EPS Fiscal": 51.2003252251368,
-        "PER Fiscal": 8.755608446407134
+        "PER Fiscal": 8.789006671759822
     },
     {
         "Empresa": "Regional",
         "Ticker": "RA.MX",
-        "Price": 158.35,
+        "Price": 158.38,
         "Shares": 266614245,
         "Net Income TTM": 6532107264,
         "EPS TTM": 24.50021852358264,
-        "PER TTM": 6.463207658641106,
+        "PER TTM": 6.464432137515493,
         "Net Income Fiscal": 6619000000.0,
         "EPS Fiscal": 24.82613035173721,
-        "PER Fiscal": 6.378360129286901
+        "PER Fiscal": 6.379568533479377
     },
     {
         "Empresa": "OrganizacionSoriana",
         "Ticker": "SORIANAB.MX",
-        "Price": 31.92,
+        "Price": 31.99,
         "Shares": 1769365000,
         "Net Income TTM": 3676380928,
         "EPS TTM": 2.0777967960256927,
-        "PER TTM": 15.362426230060132,
+        "PER TTM": 15.396115761266403,
         "Net Income Fiscal": 5021000000.0,
         "EPS Fiscal": 2.8377412235463004,
-        "PER Fiscal": 11.248382951603267
+        "PER Fiscal": 11.27305045807608
     },
     {
         "Empresa": "MegacableCpo",
         "Ticker": "MEGACPO.MX",
-        "Price": 56.79,
-        "Shares": 0,
+        "Price": 57.05,
+        "Shares": null,
         "Net Income TTM": null,
         "EPS TTM": null,
         "PER TTM": null,
@@ -506,26 +506,26 @@
     {
         "Empresa": "CorporacionInmobiliariaVesta",
         "Ticker": "VESTA.MX",
-        "Price": 69.4,
+        "Price": 69.23,
         "Shares": 928201237,
         "Net Income TTM": 487734112,
         "EPS TTM": 0.5254616052617909,
-        "PER TTM": 132.07435006678395,
+        "PER TTM": 131.75082500177885,
         "Net Income Fiscal": 241902323.0,
         "EPS Fiscal": 0.2606140924589179,
-        "PER Fiscal": 266.2941184231621
+        "PER Fiscal": 265.64181294575667
     },
     {
         "Empresa": "LaComercial",
         "Ticker": "LACOMERUBC.MX",
-        "Price": 30.55,
+        "Price": 30.45,
         "Shares": 1086000000,
         "Net Income TTM": 2427159040,
         "EPS TTM": 2.2349530755064455,
-        "PER TTM": 13.669190791881526,
+        "PER TTM": 13.624447123168329,
         "Net Income Fiscal": 2684722000.0,
         "EPS Fiscal": 2.4721197053407,
-        "PER Fiscal": 12.357815818546577
+        "PER Fiscal": 12.317364702937585
     },
     {
         "Empresa": "Lamosa",
@@ -590,25 +590,25 @@
     {
         "Empresa": "GenommaLabB",
         "Ticker": "LABB.MX",
-        "Price": 15.28,
+        "Price": 15.25,
         "Shares": 977752666,
         "Net Income TTM": 1710320000,
         "EPS TTM": 1.7492358338402116,
-        "PER TTM": 8.735242958323589,
+        "PER TTM": 8.718092612201225,
         "Net Income Fiscal": 1613998000.0,
         "EPS Fiscal": 1.6507221673993369,
-        "PER Fiscal": 9.256554677564656
+        "PER Fiscal": 9.238380813668915
     },
     {
         "Empresa": "BolsaMexicanaValores",
         "Ticker": "BOLSAA.MX",
-        "Price": 38.95,
+        "Price": 38.97,
         "Shares": 551591000,
         "Net Income TTM": 1613337984,
         "EPS TTM": 2.924880906323707,
-        "PER TTM": 13.316781519476084,
+        "PER TTM": 13.323619404723567,
         "Net Income Fiscal": 1601954000.0,
         "EPS Fiscal": 2.904242455007424,
-        "PER Fiscal": 13.411414716028052
+        "PER Fiscal": 13.418301193417538
     }
 ]
