@@ -27,13 +27,13 @@
         "Empresa": "Banorte",
         "Ticker": "GFNORTEO.MX",
         "Price": 200.4,
-        "Shares": null,
+        "Shares": 2774660273,
         "Net Income TTM": 63724793856,
-        "EPS TTM": null,
-        "PER TTM": null,
+        "EPS TTM": 22.966701356595234,
+        "PER TTM": 8.725676225264806,
         "Net Income Fiscal": 58788000000.0,
-        "EPS Fiscal": null,
-        "PER Fiscal": null
+        "EPS Fiscal": 21.187458721365417,
+        "PER Fiscal": 9.458425507062666
     },
     {
         "Empresa": "Bimbo",
@@ -291,25 +291,25 @@
         "Empresa": "VistaOilGas",
         "Ticker": "VISTAA.MX",
         "Price": 997.47,
-        "Shares": 110107402,
+        "Shares": 110077402,
         "Net Income TTM": 808600000,
-        "EPS TTM": 7.343738797869375,
-        "PER TTM": 135.8259093160277,
+        "EPS TTM": 7.3457402274083465,
+        "PER TTM": 135.78890201946575,
         "Net Income Fiscal": 719063000.0,
-        "EPS Fiscal": 6.5305600435472995,
-        "PER Fiscal": 152.7388146420272
+        "EPS Fiscal": 6.5323398530063415,
+        "PER Fiscal": 152.69719923419785
     },
     {
         "Empresa": "FibraUnoAdministracion",
         "Ticker": "FUNO11.MX",
         "Price": 37.02,
-        "Shares": 3838823784,
+        "Shares": 3810649852,
         "Net Income TTM": 25449457664,
-        "EPS TTM": 6.629493588653873,
-        "PER TTM": 5.584136933680474,
+        "EPS TTM": 6.678508562166368,
+        "PER TTM": 5.543153782824753,
         "Net Income Fiscal": 24456014000.0,
-        "EPS Fiscal": 6.370705032601726,
-        "PER Fiscal": 5.810973794980654
+        "EPS Fiscal": 6.417806660237856,
+        "PER Fiscal": 5.768325840876605
     },
     {
         "Empresa": "GrupoAeroportuarioDelCentroNorte",
@@ -495,7 +495,7 @@
         "Empresa": "MegacableCpo",
         "Ticker": "MEGACPO.MX",
         "Price": 58.74,
-        "Shares": null,
+        "Shares": 0,
         "Net Income TTM": null,
         "EPS TTM": null,
         "PER TTM": null,
