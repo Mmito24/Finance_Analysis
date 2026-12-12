@@ -2,757 +2,757 @@
     {
         "Empresa": "NVIDIA Corporation",
         "Ticker": "NVDA",
-        "Price": 125.57,
+        "Price": 127.53,
         "Shares": 24000000000,
         "Net Income TTM": 226256994304,
         "EPS TTM": 9.427374762666666,
-        "PER TTM": 13.319720830158316,
+        "PER TTM": 13.527626005177112,
         "Net Income Fiscal": 120067000000.0,
         "EPS Fiscal": 5.002791666666667,
-        "PER Fiscal": 25.099985841238638
+        "PER Fiscal": 25.49176709670434
     },
     {
         "Empresa": "Microsoft Corporation",
         "Ticker": "MSFT",
-        "Price": 441.6,
+        "Price": 439.91,
         "Shares": 7426194552,
         "Net Income TTM": 142630993920,
         "EPS TTM": 19.206471487013097,
-        "PER TTM": 22.992250309933198,
+        "PER TTM": 22.904259134607592,
         "Net Income Fiscal": 133749000000.0,
         "EPS Fiscal": 18.01043577076487,
-        "PER Fiscal": 24.51911800584079
+        "PER Fiscal": 24.425283518907207
     },
     {
         "Empresa": "Apple Inc.",
         "Ticker": "AAPL",
-        "Price": 341.43,
+        "Price": 338.65,
         "Shares": 14532182000,
         "Net Income TTM": 132175003648,
         "EPS TTM": 9.0953308765332,
-        "PER TTM": 37.53904114482752,
+        "PER TTM": 37.2333898125409,
         "Net Income Fiscal": 132175000000.0,
         "EPS Fiscal": 9.09533062550414,
-        "PER Fiscal": 37.53904218089654
+        "PER Fiscal": 37.23339084017401
     },
     {
         "Empresa": "Amazon.com Inc.",
         "Ticker": "AMZN",
-        "Price": 249.89,
+        "Price": 252.39,
         "Shares": 10813138306,
         "Net Income TTM": 134779002880,
         "EPS TTM": 12.46437427006864,
-        "PER TTM": 20.04833893668245,
+        "PER TTM": 20.248910577571262,
         "Net Income Fiscal": 77670000000.0,
         "EPS Fiscal": 7.18292856356997,
-        "PER Fiscal": 34.78943132852247
+        "PER Fiscal": 35.13747878268752
     },
     {
         "Empresa": "Alphabet Inc.",
         "Ticker": "GOOGL",
-        "Price": 271.98,
+        "Price": 268.85,
         "Shares": 5888000000,
         "Net Income TTM": 235310006272,
         "EPS TTM": 39.96433530434783,
-        "PER TTM": 6.805567962753295,
+        "PER TTM": 6.727248131429603,
         "Net Income Fiscal": 132170000000.0,
         "EPS Fiscal": 22.44735054347826,
-        "PER Fiscal": 12.116351970946509
+        "PER Fiscal": 11.976914579707952
     },
     {
         "Empresa": "Meta Platforms Inc.",
         "Ticker": "META",
-        "Price": 649.34,
+        "Price": 687.34,
         "Shares": 2214472367,
         "Net Income TTM": 75249000448,
         "EPS TTM": 33.98055517393593,
-        "PER TTM": 19.109163952037562,
+        "PER TTM": 20.227450566411278,
         "Net Income Fiscal": 60458000000.0,
         "EPS Fiscal": 27.301311545333906,
-        "PER Fiscal": 23.784205345657814
+        "PER Fiscal": 25.176079869227895
     },
     {
         "Empresa": "Broadcom Inc.",
         "Ticker": "AVGO",
-        "Price": 322.66,
+        "Price": 350.8,
         "Shares": 4773629865,
         "Net Income TTM": 45466001408,
         "EPS TTM": 9.52440861436583,
-        "PER TTM": 33.87716897333934,
+        "PER TTM": 36.83168312107927,
         "Net Income Fiscal": 23126000000.0,
         "EPS Fiscal": 4.844531447559142,
-        "PER Fiscal": 66.6029322944262
+        "PER Fiscal": 72.41154357182393
     },
     {
         "Empresa": "Tesla Inc.",
         "Ticker": "TSLA",
-        "Price": 347.87,
+        "Price": 349.17,
         "Shares": 3952757946,
         "Net Income TTM": 3220000000,
         "EPS TTM": 0.8146210934212362,
-        "PER TTM": 427.0328902717454,
+        "PER TTM": 428.6287242250994,
         "Net Income Fiscal": 3794000000.0,
         "EPS Fiscal": 0.959836157900674,
-        "PER Fiscal": 362.4264382380127
+        "PER Fiscal": 363.78083605820245
     },
     {
         "Empresa": "Berkshire Hathaway Inc.",
         "Ticker": "BRK-B",
-        "Price": 563.55,
+        "Price": 560.72,
         "Shares": 1403805594,
         "Net Income TTM": 77084000256,
         "EPS TTM": 54.910737345302245,
-        "PER TTM": 10.26302008031974,
+        "PER TTM": 10.211481890580933,
         "Net Income Fiscal": 66968000000.0,
         "EPS Fiscal": 47.70461115572389,
-        "PER Fiscal": 11.813323415641799
+        "PER Fiscal": 11.754000009970136
     },
     {
         "Empresa": "Taiwan Semiconductor Manufacturing Company Limited",
         "Ticker": "TSM",
-        "Price": 324.26,
+        "Price": 330.97,
         "Shares": 5186472994,
         "Net Income TTM": 2527571476480,
         "EPS TTM": 487.3391762386568,
-        "PER TTM": 0.6653682195276772,
+        "PER TTM": 0.6791368642974013,
         "Net Income Fiscal": 1697604000000.0,
         "EPS Fiscal": 327.3137644722883,
-        "PER Fiscal": 0.9906702228755587
+        "PER Fiscal": 1.0111704301027684
     },
     {
         "Empresa": "JPMorgan Chase & Co.",
         "Ticker": "JPM",
-        "Price": 303.18,
+        "Price": 302.9,
         "Shares": 2655609509,
         "Net Income TTM": 64526999552,
         "EPS TTM": 24.29837644929144,
-        "PER TTM": 12.47737685819091,
+        "PER TTM": 12.465853454535345,
         "Net Income Fiscal": 57048000000.0,
         "EPS Fiscal": 21.482074004728982,
-        "PER Fiscal": 14.11316244107804
+        "PER Fiscal": 14.100128317839363
     },
     {
         "Empresa": "Walmart Inc.",
         "Ticker": "WMT",
-        "Price": 124.62,
+        "Price": 124.17,
         "Shares": 7918469898,
         "Net Income TTM": 20878000128,
         "EPS TTM": 2.6366205083728667,
-        "PER TTM": 47.265049939593524,
+        "PER TTM": 47.09437691381261,
         "Net Income Fiscal": 21893000000.0,
         "EPS Fiscal": 2.7648018218178243,
-        "PER Fiscal": 45.07375502163979
+        "PER Fiscal": 44.91099471222125
     },
     {
         "Empresa": "Eli Lilly and Company",
         "Ticker": "LLY",
-        "Price": 1369.98,
+        "Price": 1374.86,
         "Shares": 890745031,
         "Net Income TTM": 27580000256,
         "EPS TTM": 30.962844917627162,
-        "PER TTM": 44.24593423649097,
+        "PER TTM": 44.403542492869946,
         "Net Income Fiscal": 20640000000.0,
         "EPS Fiscal": 23.171613965478297,
-        "PER Fiscal": 59.123201432625
+        "PER Fiscal": 59.33380393995446
     },
     {
         "Empresa": "Oracle Corporation",
         "Ticker": "ORCL",
-        "Price": 96.76,
+        "Price": 97.18,
         "Shares": 3117708046,
         "Net Income TTM": 18736001024,
         "EPS TTM": 6.009543147581819,
-        "PER TTM": 16.101057538614278,
+        "PER TTM": 16.170946378695074,
         "Net Income Fiscal": 17087000000.0,
         "EPS Fiscal": 5.480628637412831,
-        "PER Fiscal": 17.654909026216423
+        "PER Fiscal": 17.731542570976767
     },
     {
         "Empresa": "Visa Inc.",
         "Ticker": "V",
-        "Price": 430.51,
+        "Price": 429.4,
         "Shares": 1722972355,
         "Net Income TTM": 23311998976,
         "EPS TTM": 13.530106219260842,
-        "PER TTM": 31.818671119310622,
+        "PER TTM": 31.736631852063788,
         "Net Income Fiscal": 23504000000.0,
         "EPS Fiscal": 13.64154214766841,
-        "PER Fiscal": 31.55874866197456
+        "PER Fiscal": 31.4773795625
     },
     {
         "Empresa": "Netflix Inc.",
         "Ticker": "NFLX",
-        "Price": 59.99,
+        "Price": 61.89,
         "Shares": 4106325903,
         "Net Income TTM": 14766653440,
         "EPS TTM": 3.5960743956566565,
-        "PER TTM": 16.682079790244607,
+        "PER TTM": 17.210433709255522,
         "Net Income Fiscal": 10981201000.0,
         "EPS Fiscal": 2.6742156515091393,
-        "PER Fiscal": 22.43274582816306
+        "PER Fiscal": 23.143234527504777
     },
     {
         "Empresa": "Mastercard Incorporated",
         "Ticker": "MA",
-        "Price": 663.34,
+        "Price": 661.33,
         "Shares": 864657109,
         "Net Income TTM": 16958000128,
         "EPS TTM": 19.612398893721465,
-        "PER TTM": 33.82248156355598,
+        "PER TTM": 33.719995375563784,
         "Net Income Fiscal": 14968000000.0,
         "EPS Fiscal": 17.310908386922197,
-        "PER Fiscal": 38.31919071913816
+        "PER Fiscal": 38.203078961449094
     },
     {
         "Empresa": "Exxon Mobil Corporation",
         "Ticker": "XOM",
-        "Price": 161.01,
+        "Price": 152.54,
         "Shares": 4079222444,
         "Net Income TTM": 40621998080,
         "EPS TTM": 9.958269900125114,
-        "PER TTM": 16.168471191765658,
+        "PER TTM": 15.317921840829351,
         "Net Income Fiscal": 28844000000.0,
         "EPS Fiscal": 7.070955407794869,
-        "PER Fiscal": 22.770614537111356
+        "PER Fiscal": 21.572756608229092
     },
     {
         "Empresa": "Costco Wholesale Corporation",
         "Ticker": "COST",
-        "Price": 1066.32,
-        "Shares": 443812005,
-        "Net Income TTM": 9226000384,
-        "EPS TTM": 20.788082070920996,
-        "PER TTM": 51.294775360330185,
+        "Price": 1048.88,
+        "Shares": 443801000,
+        "Net Income TTM": 9738999808,
+        "EPS TTM": 21.94451974646294,
+        "PER TTM": 47.79689927682562,
         "Net Income Fiscal": 9226000000.0,
-        "EPS Fiscal": 20.78808120568978,
-        "PER Fiscal": 51.294777495295904
+        "EPS Fiscal": 20.78859669085919,
+        "PER Fiscal": 50.45458409711685
     },
     {
         "Empresa": "Johnson & Johnson",
         "Ticker": "JNJ",
-        "Price": 257.19,
+        "Price": 258.48,
         "Shares": 2407310266,
         "Net Income TTM": 16094999552,
         "EPS TTM": 6.685884980976524,
-        "PER TTM": 38.467607613919114,
+        "PER TTM": 38.66055140575378,
         "Net Income Fiscal": 26804000000.0,
         "EPS Fiscal": 11.134418516204674,
-        "PER Fiscal": 23.098646743491273
+        "PER Fiscal": 23.214503714209823
     },
     {
         "Empresa": "The Procter & Gamble Company",
         "Ticker": "PG",
-        "Price": 173.73,
+        "Price": 173.06,
         "Shares": 2317783143,
         "Net Income TTM": 15736000512,
         "EPS TTM": 6.789246250031943,
-        "PER TTM": 25.588996716562253,
+        "PER TTM": 25.49031124024788,
         "Net Income Fiscal": 16046000000.0,
         "EPS Fiscal": 6.922994521062491,
-        "PER Fiscal": 25.094632022522124
+        "PER Fiscal": 24.997853092831857
     },
     {
         "Empresa": "Palantir Technologies Inc.",
         "Ticker": "PLTR",
-        "Price": 180.87,
+        "Price": 179.83,
         "Shares": 2306705341,
         "Net Income TTM": 3669104896,
         "EPS TTM": 1.5906257426054142,
-        "PER TTM": 113.7099665592853,
+        "PER TTM": 113.05613582327791,
         "Net Income Fiscal": 1625033000.0,
         "EPS Fiscal": 0.7044822635627651,
-        "PER Fiscal": 256.7417369534465
+        "PER Fiscal": 255.26547551466956
     },
     {
         "Empresa": "SAP SE",
         "Ticker": "SAP",
-        "Price": 199.28,
+        "Price": 196.43,
         "Shares": 1154204232,
         "Net Income TTM": 8040000000,
         "EPS TTM": 6.965838260762849,
-        "PER TTM": 28.608186486686566,
+        "PER TTM": 28.19904692683582,
         "Net Income Fiscal": 7161000000.0,
         "EPS Fiscal": 6.204274600164522,
-        "PER Fiscal": 32.1197904416925
+        "PER Fiscal": 31.660429729333895
     },
     {
         "Empresa": "The Home Depot Inc.",
         "Ticker": "HD",
-        "Price": 345.15,
+        "Price": 346.02,
         "Shares": 997852247,
         "Net Income TTM": 14339000320,
         "EPS TTM": 14.369863236876592,
-        "PER TTM": 24.019017739449353,
+        "PER TTM": 24.079561113151573,
         "Net Income Fiscal": 14156000000.0,
         "EPS Fiscal": 14.186469031421643,
-        "PER Fiscal": 24.329521266745548
+        "PER Fiscal": 24.390847309051992
     },
     {
         "Empresa": "Bank of America Corporation",
         "Ticker": "BAC",
-        "Price": 45.32,
+        "Price": 45.33,
         "Shares": 6900209006,
         "Net Income TTM": 30762999808,
         "EPS TTM": 4.45827072502447,
-        "PER TTM": 10.165376397089759,
+        "PER TTM": 10.16761941924269,
         "Net Income Fiscal": 30509000000.0,
         "EPS Fiscal": 4.4214602736629045,
-        "PER Fiscal": 10.250007281520864
+        "PER Fiscal": 10.252268977743617
     },
     {
         "Empresa": "Interactive Brokers Group Inc.",
         "Ticker": "IBKR",
-        "Price": 77.33,
+        "Price": 77.12,
         "Shares": 453103399,
         "Net Income TTM": 1176999936,
         "EPS TTM": 2.597640932726704,
-        "PER TTM": 29.769318394143056,
+        "PER TTM": 29.688475812185604,
         "Net Income Fiscal": 984000000.0,
         "EPS Fiscal": 2.1716897338922854,
-        "PER Fiscal": 35.608217321819104
+        "PER Fiscal": 35.51151842569106
     },
     {
         "Empresa": "AbbVie Inc.",
         "Ticker": "ABBV",
-        "Price": 293.04,
+        "Price": 290.78,
         "Shares": 1767616306,
         "Net Income TTM": 10302999552,
         "EPS TTM": 5.828753399155393,
-        "PER TTM": 50.27490098353836,
+        "PER TTM": 49.88716799069506,
         "Net Income Fiscal": 4226000000.0,
         "EPS Fiscal": 2.3907903461035396,
-        "PER Fiscal": 122.57034602703266
+        "PER Fiscal": 121.62505193059157
     },
     {
         "Empresa": "The Coca-Cola Company",
         "Ticker": "KO",
-        "Price": 95.18,
+        "Price": 94.18,
         "Shares": 4301902335,
         "Net Income TTM": 14629000192,
         "EPS TTM": 3.4005886356320545,
-        "PER TTM": 27.989271916833676,
+        "PER TTM": 27.695205180998062,
         "Net Income Fiscal": 13107000000.0,
         "EPS Fiscal": 3.046791623641079,
-        "PER Fiscal": 31.23941895516137
+        "PER Fiscal": 30.911204845525297
     },
     {
         "Empresa": "Novo Nordisk A_S",
         "Ticker": "NVO",
-        "Price": 40.57,
+        "Price": 40.67,
         "Shares": 3329169869,
         "Net Income TTM": 113177001984,
         "EPS TTM": 33.99556238864903,
-        "PER TTM": 1.193391053108336,
+        "PER TTM": 1.196332613505448,
         "Net Income Fiscal": 102434000000.0,
         "EPS Fiscal": 30.768631229612993,
-        "PER Fiscal": 1.318550692009782
+        "PER Fiscal": 1.321800755337388
     },
     {
         "Empresa": "ASML Holding N.V.",
         "Ticker": "ASML",
-        "Price": 1247.01,
+        "Price": 1313.11,
         "Shares": 385417742,
         "Net Income TTM": 13474299904,
         "EPS TTM": 34.960248155882766,
-        "PER TTM": 35.669369234444794,
+        "PER TTM": 37.5600880790385,
         "Net Income Fiscal": 9609400000.0,
         "EPS Fiscal": 24.93242773447622,
-        "PER Fiscal": 50.015586660084914
+        "PER Fiscal": 52.66675247129061
     },
     {
         "Empresa": "General Electric Company",
         "Ticker": "GE",
-        "Price": 335.0,
+        "Price": 346.19,
         "Shares": 1033351921,
         "Net Income TTM": 9201999872,
         "EPS TTM": 8.90500098271942,
-        "PER TTM": 37.61931084006431,
+        "PER TTM": 38.875908118572724,
         "Net Income Fiscal": 8704000000.0,
         "EPS Fiscal": 8.423074291647831,
-        "PER Fiscal": 39.77170192267923
+        "PER Fiscal": 41.10019548839499
     },
     {
         "Empresa": "Philip Morris International Inc.",
         "Ticker": "PM",
-        "Price": 181.91,
+        "Price": 179.46,
         "Shares": 1558655629,
         "Net Income TTM": 10680999936,
         "EPS TTM": 6.852700325377646,
-        "PER TTM": 26.54573983431489,
+        "PER TTM": 26.188216539311476,
         "Net Income Fiscal": 11348000000.0,
         "EPS Fiscal": 7.280633251413357,
-        "PER Fiscal": 24.985463999946244
+        "PER Fiscal": 24.64895480968805
     },
     {
         "Empresa": "Alibaba Group Holding Limited",
         "Ticker": "BABA",
-        "Price": 85.29,
+        "Price": 87.22,
         "Shares": 2489520139,
         "Net Income TTM": 116869996544,
         "EPS TTM": 46.94478856111796,
-        "PER TTM": 1.8168150845745097,
+        "PER TTM": 1.8579272092459693,
         "Net Income Fiscal": 103592000000.0,
         "EPS Fiscal": 41.61123197083725,
-        "PER Fiscal": 2.049686970570218
+        "PER Fiscal": 2.0960686783108735
     },
     {
         "Empresa": "Cisco Systems Inc.",
         "Ticker": "CSCO",
-        "Price": 116.08,
+        "Price": 117.58,
         "Shares": 3942448184,
         "Net Income TTM": 14958999552,
         "EPS TTM": 3.7943427164647296,
-        "PER TTM": 30.592913891593383,
+        "PER TTM": 30.98823927785622,
         "Net Income Fiscal": 13267000000.0,
         "EPS Fiscal": 3.365167880669348,
-        "PER Fiscal": 34.49456434753298
+        "PER Fiscal": 34.9403073396186
     },
     {
         "Empresa": "International Business Machines Corporation",
         "Ticker": "IBM",
-        "Price": 278.38,
+        "Price": 275.3,
         "Shares": 945120805,
         "Net Income TTM": 11160000512,
         "EPS TTM": 11.808014862184734,
-        "PER TTM": 23.575512332010543,
+        "PER TTM": 23.314672551916455,
         "Net Income Fiscal": 10593000000.0,
         "EPS Fiscal": 11.208091012238377,
-        "PER Fiscal": 24.83741430151043
+        "PER Fiscal": 24.562612821344285
     },
     {
         "Empresa": "Chevron Corporation",
         "Ticker": "CVX",
-        "Price": 210.08,
+        "Price": 198.47,
         "Shares": 1951253686,
         "Net Income TTM": 26976000000,
         "EPS TTM": 13.824957868651017,
-        "PER TTM": 15.195706344709372,
+        "PER TTM": 14.355920783675117,
         "Net Income Fiscal": 12299000000.0,
         "EPS Fiscal": 6.3031271065591215,
-        "PER Fiscal": 33.329488117316856
+        "PER Fiscal": 31.487545252493696
     },
     {
         "Empresa": "Wells Fargo & Company",
         "Ticker": "WFC",
-        "Price": 76.81,
+        "Price": 75.61,
         "Shares": 3001850317,
         "Net Income TTM": 21976999936,
         "EPS TTM": 7.321151161848554,
-        "PER TTM": 10.491519475825966,
+        "PER TTM": 10.32761082628826,
         "Net Income Fiscal": 21338000000.0,
         "EPS Fiscal": 7.108282474698754,
-        "PER Fiscal": 10.805704510674385
+        "PER Fiscal": 10.636887359095041
     },
     {
         "Empresa": "T_Mobile US Inc.",
         "Ticker": "TMUS",
-        "Price": 161.43,
+        "Price": 158.27,
         "Shares": 1059272571,
         "Net Income TTM": 11301000192,
         "EPS TTM": 10.668642331908357,
-        "PER TTM": 15.131259908975144,
+        "PER TTM": 14.835064769829003,
         "Net Income Fiscal": 10992000000.0,
         "EPS Fiscal": 10.37693252986157,
-        "PER Fiscal": 15.556620372682861
+        "PER Fiscal": 15.252098782038757
     },
     {
         "Empresa": "UnitedHealth Group Incorporated",
         "Ticker": "UNH",
-        "Price": 346.02,
+        "Price": 341.69,
         "Shares": 896022611,
         "Net Income TTM": 15884000256,
         "EPS TTM": 17.727231501750573,
-        "PER TTM": 19.519122315621043,
+        "PER TTM": 19.274865337334706,
         "Net Income Fiscal": 12056000000.0,
         "EPS Fiscal": 13.45501759888066,
-        "PER Fiscal": 25.71680025366788
+        "PER Fiscal": 25.39498722234489
     },
     {
         "Empresa": "Advanced Micro Devices Inc.",
         "Ticker": "AMD",
-        "Price": 407.45,
+        "Price": 420.28,
         "Shares": 1655065573,
         "Net Income TTM": 7725000192,
         "EPS TTM": 4.667488900755475,
-        "PER TTM": 87.29533345736516,
+        "PER TTM": 90.04413485203443,
         "Net Income Fiscal": 4335000000.0,
         "EPS Fiscal": 2.6192315704702294,
-        "PER Fiscal": 155.56089220734717
+        "PER Fiscal": 160.45927543724105
     },
     {
         "Empresa": "Salesforce Inc.",
         "Ticker": "CRM",
-        "Price": 169.42,
+        "Price": 164.55,
         "Shares": 796000000,
         "Net Income TTM": 9610000384,
         "EPS TTM": 12.072864804020101,
-        "PER TTM": 14.033123268603605,
+        "PER TTM": 13.629739309696161,
         "Net Income Fiscal": 7457000000.0,
         "EPS Fiscal": 9.368090452261306,
-        "PER Fiscal": 18.084795494166553
+        "PER Fiscal": 17.564945688614728
     },
     {
         "Empresa": "Morgan Stanley",
         "Ticker": "MS",
-        "Price": 162.37,
+        "Price": 162.16,
         "Shares": 1563043865,
         "Net Income TTM": 19847999488,
         "EPS TTM": 12.698299729419302,
-        "PER TTM": 12.786751254880423,
+        "PER TTM": 12.770213607756416,
         "Net Income Fiscal": 16861000000.0,
         "EPS Fiscal": 10.78728523079549,
-        "PER Fiscal": 15.051979856476486
+        "PER Fiscal": 15.032512493232904
     },
     {
         "Empresa": "Novartis AG",
         "Ticker": "NVS",
-        "Price": 152.09,
+        "Price": 151.71,
         "Shares": 1888623572,
         "Net Income TTM": 10030999552,
         "EPS TTM": 5.311275206301407,
-        "PER TTM": 28.63530773542995,
+        "PER TTM": 28.56376182879925,
         "Net Income Fiscal": 13984000000.0,
         "EPS Fiscal": 7.404334144358546,
-        "PER Fiscal": 20.540672129968534
+        "PER Fiscal": 20.489350837251145
     },
     {
         "Empresa": "Toyota Motor Corporation",
         "Ticker": "TM",
-        "Price": 206.59,
-        "Shares": 1173604837,
+        "Price": 209.44,
+        "Shares": 1173289700,
         "Net Income TTM": 4311117987840,
-        "EPS TTM": 3673.398278470115,
-        "PER TTM": 0.05623947754612656,
+        "EPS TTM": 3674.384926280355,
+        "PER TTM": 0.05700001611208976,
         "Net Income Fiscal": 3848098000000.0,
-        "EPS Fiscal": 3278.870262529431,
-        "PER Fiscal": 0.06300645754755467
+        "EPS Fiscal": 3279.7509430109203,
+        "PER Fiscal": 0.06385850744133856
     },
     {
         "Empresa": "Linde plc",
         "Ticker": "LIN",
-        "Price": 507.98,
+        "Price": 504.56,
         "Shares": 459083779,
         "Net Income TTM": 7007000064,
         "EPS TTM": 15.263009464771352,
-        "PER TTM": 33.28177193183768,
+        "PER TTM": 33.05770078729088,
         "Net Income Fiscal": 6898000000.0,
         "EPS Fiscal": 15.02557989529837,
-        "PER Fiscal": 33.80768020533778
+        "PER Fiscal": 33.58006835781966
     },
     {
         "Empresa": "The Walt Disney Company",
         "Ticker": "DIS",
-        "Price": 132.41,
+        "Price": 131.7,
         "Shares": 1708029668,
         "Net Income TTM": 9898999808,
         "EPS TTM": 5.795566665765902,
-        "PER TTM": 22.846773686883576,
+        "PER TTM": 22.724266253021426,
         "Net Income Fiscal": 9899000000.0,
         "EPS Fiscal": 5.795566778176127,
-        "PER Fiscal": 22.846773243749873
+        "PER Fiscal": 22.724265812263862
     },
     {
         "Empresa": "HSBC Holdings plc",
         "Ticker": "HSBC",
-        "Price": 79.59,
-        "Shares": 3414714289,
+        "Price": 78.45,
+        "Shares": 3414514289,
         "Net Income TTM": 26435000320,
-        "EPS TTM": 7.741496969499459,
-        "PER TTM": 10.280957328224083,
+        "EPS TTM": 7.7419504159527035,
+        "PER TTM": 10.133105456003642,
         "Net Income Fiscal": 22285000000.0,
-        "EPS Fiscal": 6.526168257118275,
-        "PER Fiscal": 12.195517624478798
+        "EPS Fiscal": 6.526550517533945,
+        "PER Fiscal": 12.020132195290556
     },
     {
         "Empresa": "American Express Company",
         "Ticker": "AXP",
-        "Price": 302.18,
+        "Price": 300.52,
         "Shares": 670552018,
         "Net Income TTM": 12092000256,
         "EPS TTM": 18.032904131831277,
-        "PER TTM": 16.757145592905285,
+        "PER TTM": 16.665091645972257,
         "Net Income Fiscal": 10833000000.0,
         "EPS Fiscal": 16.155346206116405,
-        "PER Fiscal": 18.70464403205391
+        "PER Fiscal": 18.60189166891535
     },
     {
         "Empresa": "Abbott Laboratories",
         "Ticker": "ABT",
-        "Price": 103.18,
+        "Price": 104.1,
         "Shares": 1731941601,
         "Net Income TTM": 4677000192,
         "EPS TTM": 2.700437583634207,
-        "PER TTM": 38.20862241931248,
+        "PER TTM": 38.549307945826996,
         "Net Income Fiscal": 6524000000.0,
         "EPS Fiscal": 3.766870659052897,
-        "PER Fiscal": 27.391436908519317
+        "PER Fiscal": 27.635671469052728
     },
     {
         "Empresa": "AstraZeneca PLC",
         "Ticker": "AZN",
-        "Price": 183.92,
+        "Price": 184.69,
         "Shares": 1550924624,
         "Net Income TTM": 11029999616,
         "EPS TTM": 7.111886319499174,
-        "PER TTM": 25.86093080477583,
+        "PER TTM": 25.969200251925013,
         "Net Income Fiscal": 10225000000.0,
         "EPS Fiscal": 6.592841355261118,
-        "PER Fiscal": 27.896924874922245
+        "PER Fiscal": 28.013718220690464
     },
     {
         "Empresa": "McDonald's Corporation",
         "Ticker": "MCD",
-        "Price": 283.32,
+        "Price": 283.78,
         "Shares": 705784744,
         "Net Income TTM": 8995000320,
         "EPS TTM": 12.74467944577731,
-        "PER TTM": 22.23045320248304,
+        "PER TTM": 22.266546695611453,
         "Net Income Fiscal": 8563000000.0,
         "EPS Fiscal": 12.132594353725503,
-        "PER Fiscal": 23.35197170034801
+        "PER Fiscal": 23.38988609743314
     },
     {
         "Empresa": "Intuit Inc.",
         "Ticker": "INTU",
-        "Price": 279.31,
+        "Price": 277.49,
         "Shares": 263469358,
         "Net Income TTM": 4815000064,
         "EPS TTM": 18.275370238690147,
-        "PER TTM": 15.28341129903254,
+        "PER TTM": 15.183823713324047,
         "Net Income Fiscal": 4566000000.0,
         "EPS Fiscal": 17.330288556743664,
-        "PER Fiscal": 16.1168695538721
+        "PER Fiscal": 16.011851106311873
     },
     {
         "Empresa": "The Goldman Sachs Group Inc.",
         "Ticker": "GS",
-        "Price": 790.64,
+        "Price": 792.53,
         "Shares": 288434583,
         "Net Income TTM": 21241999360,
         "EPS TTM": 73.64581299184918,
-        "PER TTM": 10.735708764427718,
+        "PER TTM": 10.761372137852751,
         "Net Income Fiscal": 17176000000.0,
         "EPS Fiscal": 59.549031261622325,
-        "PER Fiscal": 13.27712614713088
+        "PER Fiscal": 13.308864698706916
     },
     {
         "Empresa": "Shell plc",
         "Ticker": "SHEL",
-        "Price": 97.87,
-        "Shares": 2807648163,
+        "Price": 92.55,
+        "Shares": 2806648113,
         "Net Income TTM": 32707000320,
-        "EPS TTM": 11.64925176559596,
-        "PER TTM": 8.401397958368626,
+        "EPS TTM": 11.653402565325438,
+        "PER TTM": 7.941886456010834,
         "Net Income Fiscal": 17837000000.0,
-        "EPS Fiscal": 6.35300399639141,
-        "PER Fiscal": 15.40531063030835
+        "EPS Fiscal": 6.355267665148873,
+        "PER Fiscal": 14.562722591139204
     },
     {
         "Empresa": "Blackstone Inc.",
         "Ticker": "BX",
-        "Price": 112.44,
+        "Price": 113.25,
         "Shares": 751115317,
         "Net Income TTM": 3556491008,
         "EPS TTM": 4.734946721902624,
-        "PER TTM": 23.7468353085964,
+        "PER TTM": 23.91790375932535,
         "Net Income Fiscal": 3019214000.0,
         "EPS Fiscal": 4.019641101261153,
-        "PER Fiscal": 27.972646603877696
+        "PER Fiscal": 28.174157131707123
     },
     {
         "Empresa": "RTX Corporation",
         "Ticker": "RTX",
-        "Price": 204.72,
+        "Price": 206.04,
         "Shares": 1349440548,
         "Net Income TTM": 8402999808,
         "EPS TTM": 6.227024836665868,
-        "PER TTM": 32.876053230841634,
+        "PER TTM": 33.08803247207214,
         "Net Income Fiscal": 6732000000.0,
         "EPS Fiscal": 4.988734042398139,
-        "PER Fiscal": 41.036463010481285
+        "PER Fiscal": 41.30105919636363
     },
     {
         "Empresa": "Merck & Co. Inc.",
         "Ticker": "MRK",
-        "Price": 139.48,
+        "Price": 139.17,
         "Shares": 2465245688,
         "Net Income TTM": 2452999936,
         "EPS TTM": 0.9950326443893165,
-        "PER TTM": 140.1763055578979,
+        "PER TTM": 139.8647579903402,
         "Net Income Fiscal": 18254000000.0,
         "EPS Fiscal": 7.404535819230688,
-        "PER Fiscal": 18.837102474101016
+        "PER Fiscal": 18.795236244053903
     },
     {
         "Empresa": "ServiceNow Inc.",
         "Ticker": "NOW",
-        "Price": 79.95,
+        "Price": 75.55,
         "Shares": 1037917000,
         "Net Income TTM": 1444999936,
         "EPS TTM": 1.3922114542877706,
-        "PER TTM": 57.42662133239015,
+        "PER TTM": 54.26618188445373,
         "Net Income Fiscal": 1748000000.0,
         "EPS Fiscal": 1.6841423736194705,
-        "PER Fiscal": 47.472233495423346
+        "PER Fiscal": 44.859627774599545
     },
     {
         "Empresa": "Texas Instruments Incorporated",
         "Ticker": "TXN",
-        "Price": 269.79,
+        "Price": 275.85,
         "Shares": 913770316,
         "Net Income TTM": 7072000000,
         "EPS TTM": 7.739362809417416,
-        "PER TTM": 34.85945893009616,
+        "PER TTM": 35.64246912734729,
         "Net Income Fiscal": 5001000000.0,
         "EPS Fiscal": 5.472928932394867,
-        "PER Fiscal": 49.29535963880024
+        "PER Fiscal": 50.40262780815837
     },
     {
         "Empresa": "PepsiCo Inc.",
         "Ticker": "PEP",
-        "Price": 134.17,
+        "Price": 133.97,
         "Shares": 1362741092,
         "Net Income TTM": 10896000000,
         "EPS TTM": 7.995649403958827,
-        "PER TTM": 16.780375579445664,
+        "PER TTM": 16.75536197643539,
         "Net Income Fiscal": 8240000000.0,
         "EPS Fiscal": 6.04663648023318,
-        "PER Fiscal": 22.189195669131067
+        "PER Fiscal": 22.156119429033982
     },
     {
         "Empresa": "Caterpillar Inc.",
         "Ticker": "CAT",
-        "Price": 530.2,
+        "Price": 530.0,
         "Shares": 457594174,
         "Net Income TTM": 11831000064,
         "EPS TTM": 25.854787355749856,
-        "PER TTM": 20.506840481984806,
+        "PER TTM": 20.499104970675116,
         "Net Income Fiscal": 8884000000.0,
         "EPS Fiscal": 19.41458284388035,
-        "PER Fiscal": 27.309368646420534
+        "PER Fiscal": 27.299067111661415
     },
     {
         "Empresa": "AT&T Inc.",
         "Ticker": "T",
-        "Price": 22.47,
+        "Price": 22.53,
         "Shares": 6736473433,
         "Net Income TTM": 13093999616,
         "EPS TTM": 1.9437469391412354,
-        "PER TTM": 11.560146821338504,
+        "PER TTM": 11.591015037149823,
         "Net Income Fiscal": 21953000000.0,
         "EPS Fiscal": 3.258826776107914,
-        "PER Fiscal": 6.895119484330615
+        "PER Fiscal": 6.913531018334169
     },
     {
         "Empresa": "Uber Technologies Inc.",
         "Ticker": "UBER",
-        "Price": 60.55,
+        "Price": 60.37,
         "Shares": 2041898070,
         "Net Income TTM": 3464999936,
         "EPS TTM": 1.696950492734439,
-        "PER TTM": 35.68165380147932,
+        "PER TTM": 35.57558117250713,
         "Net Income Fiscal": 10053000000.0,
         "EPS Fiscal": 4.923360351675145,
-        "PER Fiscal": 12.298510707102357
+        "PER Fiscal": 12.261950311936735
     }
 ]
