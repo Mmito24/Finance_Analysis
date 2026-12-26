@@ -27,13 +27,13 @@
         "Empresa": "Banorte",
         "Ticker": "GFNORTEO.MX",
         "Price": 202.54,
-        "Shares": 2774660273,
+        "Shares": null,
         "Net Income TTM": 63724793856,
-        "EPS TTM": 22.966701356595234,
-        "PER TTM": 8.818854604117433,
+        "EPS TTM": null,
+        "PER TTM": null,
         "Net Income Fiscal": 58788000000.0,
-        "EPS Fiscal": 21.187458721365417,
-        "PER Fiscal": 9.559428653694972
+        "EPS Fiscal": null,
+        "PER Fiscal": null
     },
     {
         "Empresa": "Bimbo",
@@ -63,13 +63,13 @@
         "Empresa": "Alsea",
         "Ticker": "ALSEA.MX",
         "Price": 58.23,
-        "Shares": 783922008,
+        "Shares": 783822841,
         "Net Income TTM": 1872568064,
-        "EPS TTM": 2.3887173020916133,
-        "PER TTM": 24.37709977192049,
+        "EPS TTM": 2.3890195156994665,
+        "PER TTM": 24.374016041870295,
         "Net Income Fiscal": 2232257000.0,
-        "EPS Fiscal": 2.8475498547299365,
-        "PER Fiscal": 20.44915909137702
+        "EPS Fiscal": 2.847910118505975,
+        "PER Fiscal": 20.446572250162056
     },
     {
         "Empresa": "Cemex",
@@ -183,13 +183,13 @@
         "Empresa": "GpoFinbursa",
         "Ticker": "GFINBURO.MX",
         "Price": 42.89,
-        "Shares": 5972484292,
+        "Shares": 59679550000,
         "Net Income TTM": 25534681088,
-        "EPS TTM": 4.275386897576792,
-        "PER TTM": 10.031840632787933,
+        "EPS TTM": 0.4278631639816319,
+        "PER TTM": 100.24232888120574,
         "Net Income Fiscal": 30866000000.0,
-        "EPS Fiscal": 5.168033684298554,
-        "PER Fiscal": 8.299094514478066
+        "EPS Fiscal": 0.517195588773709,
+        "PER Fiscal": 82.92800814812414
     },
     {
         "Empresa": "GrupoAeroportuarioPacificoB",
@@ -303,13 +303,13 @@
         "Empresa": "FibraUnoAdministracion",
         "Ticker": "FUNO11.MX",
         "Price": 36.37,
-        "Shares": 3810649852,
+        "Shares": 3838823784,
         "Net Income TTM": 25449457664,
-        "EPS TTM": 6.678508562166368,
-        "PER TTM": 5.44582666346127,
+        "EPS TTM": 6.629493588653873,
+        "PER TTM": 5.486090229010233,
         "Net Income Fiscal": 24456014000.0,
-        "EPS Fiscal": 6.417806660237856,
-        "PER Fiscal": 5.667045133243708
+        "EPS Fiscal": 6.370705032601726,
+        "PER Fiscal": 5.708944271297849
     },
     {
         "Empresa": "GrupoAeroportuarioDelCentroNorte",
@@ -495,7 +495,7 @@
         "Empresa": "MegacableCpo",
         "Ticker": "MEGACPO.MX",
         "Price": 64.48,
-        "Shares": 0,
+        "Shares": null,
         "Net Income TTM": null,
         "EPS TTM": null,
         "PER TTM": null,
